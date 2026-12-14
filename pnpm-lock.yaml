@@ -22,8 +22,8 @@ importers:
         specifier: ^2.4.0
         version: 2.4.0
       '@noble/hashes':
-        specifier: ^1.8.0
-        version: 1.8.0
+        specifier: ^1.8.2
+        version: 1.8.2
       '@taquito/local-forging':
         specifier: ^25.0.0
         version: 25.0.0
@@ -82,8 +82,8 @@ importers:
   packages/core:
     dependencies:
       '@noble/hashes':
-        specifier: ^1.6.0
-        version: 1.8.0
+        specifier: ^1.8.2
+        version: 1.8.2
       viem:
         specifier: ^2.57.16
         version: 2.57.16(typescript@5.9.3)(zod@3.25.76)
@@ -381,12 +381,20 @@ packages:
     resolution: {integrity: sha512-jCs9ldd7NwzpgXDIf6P3+NrHh9/sD6CQdxHyjQI+h/6rDNo88ypBxxz45UDuZHz9r3tNz7N/VInSVoVdtXEI4A==}
     engines: {node: ^14.21.3 || >=16}
 
+  '@noble/hashes@1.8.2':
+    resolution: {integrity: sha512-VikVyIydzTgljeRv24Tm3dC6OlUzV9maz6WNtXgNsXXqSWsLggZ5SiVRjnIOuPIscCxpV/8PszvRW2mpsVgKBA==}
+    engines: {node: ^14.21.3 || >=16}
+
   '@noble/hashes@2.2.0':
     resolution: {integrity: sha512-IYqDGiTXab6FniAgnSdZwgWbomxpy9FtYvLKs7wCUs2a8RkITG+DFGO1DM9cr+E3/RgADRpFjrKVaJ1z6sjtEg==}
     engines: {node: '>= 20.19.0'}
 
   '@noble/hashes@2.4.0':
     resolution: {integrity: sha512-X5XaVWZIBCT7HHZGm5I7ZQXDwLG+bGXuSrMQAW+7Zvl87h1kmc1ZB1VSRJcpUfoUrGQp4Fkoxm5kZ+Ms+aW+eA==}
+    engines: {node: '>= 20.19.0'}
+
+  '@noble/hashes@2.5.0':
+    resolution: {integrity: sha512-SJV8dKyHXdSX3YveupF9LGoP5fzCZVsB0uC9m30zc0b3/K6yElQq4VKAaCnw06yr2/sznoE7FrBBFRVtiUi7nA==}
     engines: {node: '>= 20.19.0'}
 
   '@nomicfoundation/edr-darwin-arm64@0.22.2':
@@ -2031,9 +2039,13 @@ snapshots:
 
   '@noble/hashes@1.8.0': {}
 
+  '@noble/hashes@1.8.2': {}
+
   '@noble/hashes@2.2.0': {}
 
   '@noble/hashes@2.4.0': {}
+
+  '@noble/hashes@2.5.0': {}
 
   '@nomicfoundation/edr-darwin-arm64@0.22.2':
     optional: true
@@ -2280,12 +2292,12 @@ snapshots:
   '@scure/bip32@1.7.0':
     dependencies:
       '@noble/curves': 1.9.7
-      '@noble/hashes': 1.8.0
+      '@noble/hashes': 1.8.2
       '@scure/base': 1.2.6
 
   '@scure/bip39@1.6.0':
     dependencies:
-      '@noble/hashes': 1.8.0
+      '@noble/hashes': 1.8.2
       '@scure/base': 1.2.6
 
   '@scure/bip39@2.4.0':
@@ -2390,7 +2402,7 @@ snapshots:
   '@taquito/signer@25.0.0':
     dependencies:
       '@noble/curves': 1.9.7
-      '@noble/hashes': 2.4.0
+      '@noble/hashes': 2.5.0
       '@scure/bip39': 2.4.0
       '@stablelib/nacl': 1.0.4
       '@taquito/core': 25.0.0
@@ -2415,7 +2427,7 @@ snapshots:
   '@taquito/utils@25.0.0':
     dependencies:
       '@noble/curves': 1.9.7
-      '@noble/hashes': 2.4.0
+      '@noble/hashes': 2.5.0
       '@taquito/core': 25.0.0
       '@types/bs58check': 2.1.2
       bignumber.js: 10.0.2
@@ -2620,7 +2632,7 @@ snapshots:
 
   bs58check@3.0.1:
     dependencies:
-      '@noble/hashes': 1.8.0
+      '@noble/hashes': 1.8.2
       bs58: 5.0.0
 
   buffer-image-size@0.6.4:
@@ -3029,7 +3041,7 @@ snapshots:
       '@adraffy/ens-normalize': 1.11.1
       '@noble/ciphers': 1.3.0
       '@noble/curves': 1.9.1
-      '@noble/hashes': 1.8.0
+      '@noble/hashes': 1.8.2
       '@scure/bip32': 1.7.0
       '@scure/bip39': 1.6.0
       abitype: 1.2.3(typescript@5.9.3)(zod@3.25.76)
